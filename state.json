@@ -1,11 +1,16 @@
 {
-  "currentDay": 62,
+  "currentDay": 63,
   "currentFeatureIndex": 4,
   "history": [],
-  "lastPublishedDay": 61,
-  "lastPublishedChallengeDate": "2026-12-10",
+  "lastPublishedDay": 62,
+  "lastPublishedChallengeDate": "2026-12-11",
   "lastPublishedFeatureDate": "2026-12-10",
-  "lastPublishedAt": "2026-12-10T15:21:34.008Z",
+  "lastPublishedAt": "2026-12-11T00:42:48.245Z",
   "lastPublishedFeatureId": 3,
-  "lastScheduledAt": "2026-12-10T00:42:34.188Z"
+  "lastScheduledAt": "2026-12-11T00:47:20.473Z",
+  "scheduledFeatureId": 4,
+  "scheduledFeatureDate": "2026-12-11",
+  "scheduledFeatureTime": "2026-12-11T16:15:00.000Z",
+  "scheduledFbPostId": "1182503357593033",
+  "scheduledYtVideoId": "BAWWg3e8SZ8"
 }
